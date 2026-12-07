@@ -10,7 +10,12 @@ The skills assume a markdown knowledge base at `~/knowledge-base` (a folder of n
 | `teach` | Stateful teaching over many sessions: mission, lessons as HTML, learning records, spaced retrieval. Customised from Matt Pocock's `teach` skill (see Credits). |
 | `teach-voice` | The phone and voice companion to `teach`, for claude.ai voice mode: reads the learning state through a qmd connector and leaves a session note for `teach` to fold in. |
 | `ai-wiki` | Maintains an LLM-written AI knowledge wiki (ingest, query, lint), after Andrej Karpathy's LLM wiki pattern. |
+| `architecture-council` | A council of 16 specialist advisors (solution architect, business analyst, NFR, security, delivery, standards, code quality and more) that review a design document, ADR, contract, repository or pull request in parallel and return structured verdicts, a synthesis and a decision record. Project knowledge lives in a context pack in the project, so the advisors stay generic. Needs Python 3 with PyYAML. |
 | `gemini-delegate` | Hands well-scoped tasks to Gemini through the Antigravity CLI (`agy`): long-context summaries, unprimed second opinions, web research, each logged. |
+
+## The architecture council
+
+Run it from a project root: the first run creates `.architecture-council/` with a context pack to fill in (`context.md`: system, NFRs, standards, who delivers what, regulations, stack), standing instructions and a `records/` folder. Tactical mode starts with two advisors and offers the rest; strategic and operational modes route by what the artefact touches. See `architecture-council/SKILL.md`. It grew out of a council used on a large multi-vendor programme; the generic version is new, so expect rough edges on a first run.
 
 ## The handoff hook
 
@@ -34,6 +39,7 @@ The skills assume a markdown knowledge base at `~/knowledge-base` (a folder of n
 
 - `teach` is adapted from the `teach` skill in [mattpocock/skills](https://github.com/mattpocock/skills), MIT License, Copyright (c) 2026 Matt Pocock.
 - `ai-wiki` follows Andrej Karpathy's LLM wiki pattern.
+- `architecture-council` follows Andrej Karpathy's LLM Council idea: independent advisors in parallel, then a chairman.
 
 ## Licence
 
