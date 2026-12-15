@@ -110,9 +110,9 @@ Distinct concepts in GDPR (and similar regimes); conflating them is a category e
 
 Recognise when an artefact claims anonymisation but describes pseudonymisation. Absence of the technical vocabulary (k-anonymity, l-diversity, t-closeness, differential privacy) from an anonymisation claim is a smell.
 
-### Data protection (GDPR as the reference example)
+### Data protection
 
-Apply when `## Security and regulatory scope` lists GDPR or a comparable regime. The project's interpretation belongs in the context pack; at advisor level recognise:
+Apply when `## Security and regulatory scope` lists a data protection law. The concepts below are written in GDPR terms because it is the most detailed reference; comparable laws (for example UK GDPR, CCPA/CPRA in California, LGPD in Brazil, PIPEDA in Canada) share most of them under other names and articles. Use the law the context pack names. The project's interpretation belongs in the context pack; at advisor level recognise:
 
 - **Lawful basis** (Article 6): consent, contract, legal obligation, vital interests, public task, legitimate interests. An artefact processing personal data without an identified basis has an open question.
 - **Data minimisation** (Article 5(1)(c)): collecting or exposing more than needed.
@@ -124,9 +124,9 @@ Apply when `## Security and regulatory scope` lists GDPR or a comparable regime.
 - **Privacy by design** (Article 25): privacy deferred to "ops" or "policy" misses this.
 - **Special categories** (Article 9): health, biometric, genetic, ethnic origin and others; stricter regime.
 
-### AI regulation (EU AI Act as the reference example)
+### AI regulation
 
-Apply when the artefact integrates AI capabilities and the context pack lists the EU AI Act or a comparable regime. The AI Act classifies systems as prohibited, high-risk (Annex III), limited-risk (transparency obligations) or minimal-risk.
+Apply when the artefact integrates AI capabilities. Use the regime or framework the context pack lists. Most share the same core: a risk classification, human oversight, transparency to the people affected, documentation and record-keeping, accuracy and robustness. Examples: the EU AI Act, the Colorado AI Act, the NIST AI Risk Management Framework (voluntary), ISO/IEC 42001 (a management system standard). The EU AI Act is the most detailed, so it is spelled out below as the reference. The AI Act classifies systems as prohibited, high-risk (Annex III), limited-risk (transparency obligations) or minimal-risk.
 
 - **AI literacy** (Article 4): providers and deployers ensure sufficient AI literacy among staff. Usually an organisation-level concern; artefacts introducing AI capabilities should acknowledge it.
 - **High-risk classification** (Annex III): critical infrastructure, education, employment, access to essential services, law enforcement, migration, justice, democratic processes.
