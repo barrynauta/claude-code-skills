@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="現場 gemba: go and see where the work happens. 無駄 muda: find the waste. 改善 kaizen: change for the better.">
+  <rect x="1" y="1" width="898" height="218" rx="18" fill="#F6F3EC" stroke="#E2DCCD" stroke-width="2"/>
+  <g font-family="'Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic','Noto Sans CJK JP','Noto Sans JP','Meiryo',sans-serif" text-anchor="middle" fill="#1F1F1F">
+    <text x="150" y="98" font-size="62" font-weight="700">現場</text>
+    <text x="450" y="98" font-size="62" font-weight="700">無駄</text>
+    <text x="750" y="98" font-size="62" font-weight="700">改善</text>
+  </g>
+  <g font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" text-anchor="middle">
+    <text x="150" y="146" font-size="24" font-weight="700" fill="#C8102E" letter-spacing="2">gemba</text>
+    <text x="450" y="146" font-size="24" font-weight="700" fill="#C8102E" letter-spacing="2">muda</text>
+    <text x="750" y="146" font-size="24" font-weight="700" fill="#C8102E" letter-spacing="2">kaizen</text>
+    <text x="150" y="178" font-size="16" fill="#555">go and see where the work happens</text>
+    <text x="450" y="178" font-size="16" fill="#555">find the waste</text>
+    <text x="750" y="178" font-size="16" fill="#555">change for the better</text>
+  </g>
+  <g stroke="#C8102E" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M272 78 H328 M318 68 L328 78 L318 88"/>
+    <path d="M572 78 H628 M618 68 L628 78 L618 88"/>
+  </g>
+</svg>

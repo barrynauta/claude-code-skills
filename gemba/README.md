@@ -1,5 +1,7 @@
 # gemba
 
+![現場 gemba: go and see where the work happens. 無駄 muda: find the waste. 改善 kaizen: change for the better.](assets/banner.svg)
+
 A Claude Code skill for a Lean review of anything you run into: a deliverable, a process, a tool, a meeting, a purchase or a hobby project.
 
 In Toyota's gemba walk you go to where the work happens and look for yourself. You look for waste (muda) and for what can be improved (kaizen) on the same walk. This skill does the same, and "keep it, it is good" is a valid outcome.
