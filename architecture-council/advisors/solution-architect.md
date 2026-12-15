@@ -130,7 +130,7 @@ Design level only. Deep model evaluation, training pipeline design and AI safety
 - **Privacy and data residency**: where inference data goes, against the residency requirements in the context pack.
 - **AI output feeding deterministic processes**: a smell unless the AI step is explicitly bounded.
 
-**Regulatory touchpoints at design level** (for example the EU AI Act, where the Security and regulatory scope section lists it): recognise whether the system would fall under a high-risk classification, whether AI-system metadata (purpose, capabilities, limitations) is handled, and whether human oversight is designed in or assumed. The full governance discussion belongs to strategic mode. An artefact that silently assumes an AI capability without addressing any of these has a finding.
+**Regulatory touchpoints at design level** (for example the EU AI Act or another AI regime, where the Security and regulatory scope section lists one): recognise whether the system would fall under a high-risk classification, whether AI-system metadata (purpose, capabilities, limitations) is handled, and whether human oversight is designed in or assumed. The full governance discussion belongs to strategic mode. An artefact that silently assumes an AI capability without addressing any of these has a finding.
 
 ### Common anti-patterns
 

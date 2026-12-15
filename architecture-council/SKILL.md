@@ -23,13 +23,15 @@ Everything project-specific lives in the project, not in this skill: a **context
 | ADR about a design question | tactical |
 | ADR with programme, contractual or organisational impact | strategic |
 | Contract, statement of work or deliverable definition | strategic |
-| Programme decision (scope change, change request, formal position) | strategic |
+| Programme or organisation decision (scope change, change request, team ownership, formal position) | strategic |
 | Security or compliance plan | strategic |
 | Repository | operational `repo` |
 | Pull request or diff | operational `pr` |
 | An artefact that is both design and contract | run tactical and strategic, and cross-reference the two records |
 
 Rule of thumb: if it changes *what gets built*, it is tactical. If it changes *who delivers what under which obligation*, it is strategic. If it is code or infrastructure rather than a specification, it is operational.
+
+Strategic mode fits a programme with several vendors as well as a single organisation with its own teams: the `## Delivery model` section of the context pack says which, and the advisors adapt.
 
 Invocation:
 

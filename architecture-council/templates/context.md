@@ -26,7 +26,12 @@ Security baseline (for example OWASP ASVS level 2), regulations that apply (for 
 
 ## Delivery model
 
-Who delivers what: the parties (in-house teams, vendors, contractors), their boundaries, who can commit each party, contract obligations and deliverables, the definition of done, and quality gates (coverage threshold, static analysis and dependency scanners, review rules).
+Who delivers what. Write the shape that fits:
+
+- **Several parties** (vendors, contractors, partners): the parties and their boundaries, who can commit each party, contract obligations and deliverables.
+- **One organisation** (in-house teams, or a single team): the teams and what each owns, who decides on scope, budget and roadmap, and how work is agreed between teams.
+
+In both cases: the definition of done and the quality gates (coverage threshold, static analysis and dependency scanners, review rules).
 
 ## Technology stack and conventions
 
