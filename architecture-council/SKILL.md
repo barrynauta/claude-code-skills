@@ -219,10 +219,16 @@ Artefact ID: <id or path>
 
 <this advisor's excerpts from the pre-pass; you may read the full artefact at <path> when an excerpt is not enough>
 
+## Verdict format
+
+<the Verdict format section of this SKILL.md verbatim, from "```yaml" to the line about empty lists>
+
 ## Output
 
-Return only the YAML verdict, starting at `advisor:`, with no fences and nothing before or after. Use null (bare) for sub_mode outside operational mode. Empty lists must be present as [].
+Return only the YAML verdict, starting at `advisor:`, with no fences and nothing before or after. Use exactly the advisor name given at the top of this prompt, the artefact ID above, and only the listed values for `overall_position` and `confidence`. Every field of the format is required; use null (bare) for sub_mode outside operational mode and [] for an empty list. Your own extra fields may follow.
 ````
+
+The subagent cannot read this file: the verdict format must be in its prompt. Without it, advisors invent their own fields and positions (seen in a test run: 6 of 13 verdicts failed validation).
 
 ### Phase 3.5: Expansion (tactical only)
 
