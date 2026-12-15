@@ -1,5 +1,9 @@
 # architecture-council
 
+![A council run: your artefact, maturity and scope that you confirm, advisors in parallel and blind to each other, a chairman, a decision record in your project; a challenged verdict can become a standing instruction.](assets/flow.svg)
+
+**In short:** point it at a design, an ADR, a contract, a repo or a PR. Two to eight specialist advisors review it in parallel, each from one angle, and you get one verdict with the findings that more than one of them saw. It remembers per project what you taught it.
+
 A Claude Code skill that reviews architecture work with a council of specialist advisors. You give it a design document, an ADR, an API spec, a contract, a repository or a pull request. Each advisor reads it from one angle, in parallel, and returns a structured verdict. Then a chairman writes one synthesis, and the run is kept as a decision record in your project.
 
 It follows Andrej Karpathy's LLM Council idea: independent advisors who do not see each other's answers, then one chairman.
@@ -65,6 +69,29 @@ The first run creates `.architecture-council/` in your project:
 3. **A synthesis and a final verdict.** The most severe position wins, the lowest confidence counts, and a lone Skeptic advises but does not block.
 4. **Commentable findings:** only those raised by two or more advisors, or by the lane owner with high confidence, each with a quote from the artefact. Zero is a valid result.
 5. **A decision record** in `.architecture-council/records/`.
+
+A made-up example of what a tactical run ends with:
+
+```
+Tenant onboarding API (outline, provisional)
+Scope: onboarding endpoints; billing and the identity provider out of scope.
+
+Verdict: accept with conditions
+  The flow fits the platform pattern. Before detailed design: decide who owns
+  a half-finished onboarding, and give the retry rule a limit.
+
+Commentable findings
+  1. Section 4.2, "the tenant is retried until active": no limit and no owner
+     for a tenant stuck half way. (Solution Architect, Business Analyst)
+  2. Section 3, "admin users are created by the operator": the operator is not
+     an actor anywhere else in the document. (Business Analyst, Skeptic)
+
+Solution Architect      accept-with-conditions  provisional  retry loop without a limit
+Business Analyst        accept-with-conditions  provisional  operator role undefined
+
+Record: .architecture-council/records/2026-12-15-tenant-onboarding-tactical.md
+Challenge a verdict, ask an advisor more, veto, or end?
+```
 
 After that you can challenge a verdict, ask one advisor more, veto the run, or end it. A challenge is checked first. If it holds, the council proposes a standing instruction so it does better next time.
 
