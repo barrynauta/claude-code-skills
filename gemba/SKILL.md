@@ -23,6 +23,14 @@ Keep the review in proportion to the thing. A review that costs more than the th
 4. **Value against cost.**
    - Work: what value did it deliver, for whom? Cost in time, money, and upkeep (who maintains it, how often it breaks). Name the opportunity cost when it is clear: what else that time could have done.
    - Personal: joy against frustration. Joy can come from how it was made (working together, learning, a good idea along the way) as well as from the result. Ask the user one short question if only they know.
+   - Waste: when you find it, name its kind where one fits, from Toyota's seven wastes (muda). A hint, not a checklist. Put the kind at the start of the finding text, for example `- **cost** (number): waiting: ...`.
+     - overproduction: more than anyone needs, or made before it is needed
+     - waiting: people or work standing still for an answer, an approval, a build
+     - transport: moving things or information between people and tools without adding value (hand-offs, copy-paste)
+     - overprocessing: more polish, steps, reviews or approvals than the result needs
+     - inventory: work started and not finished, backlogs, drafts nobody reads
+     - motion: searching, switching between tools, looking for the latest version
+     - defects: errors and the rework they cause
 5. **Done elsewhere?** Search where a duplicate would really be, and say where you searched: your notes, your own repositories (`gh repo list <you>`), your organisation's catalogues of solutions (for European public services, for example: EIRA, Joinup and CAMSS) and the web. "Reuse before buy before build" (European Interoperability Framework). A duplicate found is a finding (`duplicate`); none found after a real search is worth one line too.
 6. **Root cause (five whys), when something falls short.** For the most important shortfall (the intent not met, clear waste, a duplicate), ask "why?" up to five times, each answer the reason for the one before, until you reach a cause someone can act on; stop earlier when you get there. Back each step with evidence where you can, and mark guesses as impressions. Stop at a process, a rule or a missing step, not at a person ("X did not check" leads on to "why did the process let that through?"). Skip it in quick mode unless asked, and when nothing falls short. Write it in the note under `## Five whys` and add the root cause as a `cause` finding.
 7. **Findings.** One line each, in this exact form, so patterns can be counted later:
