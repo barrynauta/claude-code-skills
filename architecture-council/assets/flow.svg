@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="How a council run flows: your artefact, then maturity and scope which you confirm, then advisors in parallel and blind to each other, then a chairman synthesis, then a decision record in your project. Challenging a verdict can add a standing instruction for the advisors.">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#C8102E"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="898" height="298" rx="18" fill="#F6F3EC" stroke="#E2DCCD" stroke-width="2"/>
+  <g font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" text-anchor="middle">
+    <g fill="#FFFFFF" stroke="#1F1F1F" stroke-width="1.5">
+      <rect x="20" y="110" width="130" height="60" rx="10"/>
+      <rect x="180" y="110" width="150" height="60" rx="10"/>
+      <rect x="370" y="45" width="180" height="36" rx="8"/>
+      <rect x="370" y="95" width="180" height="36" rx="8"/>
+      <rect x="370" y="145" width="180" height="36" rx="8"/>
+      <rect x="370" y="195" width="180" height="36" rx="8" stroke-dasharray="5 4"/>
+      <rect x="590" y="110" width="130" height="60" rx="10"/>
+      <rect x="750" y="110" width="130" height="60" rx="10"/>
+    </g>
+    <g fill="#1F1F1F" font-size="15" font-weight="700">
+      <text x="85" y="137">Your artefact</text>
+      <text x="255" y="137">Maturity + scope</text>
+      <text x="460" y="68">Solution Architect</text>
+      <text x="460" y="118">Business Analyst</text>
+      <text x="460" y="168">Skeptic</text>
+      <text x="655" y="137">Chairman</text>
+      <text x="815" y="137">Decision record</text>
+    </g>
+    <g fill="#555" font-size="12">
+      <text x="85" y="156">doc, ADR, repo, PR</text>
+      <text x="255" y="156">you confirm first</text>
+      <text x="460" y="218">+ more, by mode</text>
+      <text x="655" y="156">synthesis, verdict</text>
+      <text x="815" y="156">in your project</text>
+      <text x="460" y="32" font-weight="700" fill="#C8102E">in parallel, blind to each other</text>
+      <text x="640" y="284">challenge a verdict: if it holds, a standing instruction for next time</text>
+    </g>
+  </g>
+  <g stroke="#C8102E" stroke-width="2" fill="none" marker-end="url(#a)">
+    <path d="M150 140 H178"/>
+    <path d="M330 140 C350 140 350 63 368 63"/>
+    <path d="M330 140 C350 140 350 113 368 113"/>
+    <path d="M330 140 C350 140 350 163 368 163"/>
+    <path d="M330 140 C350 140 350 213 368 213"/>
+    <path d="M550 63 C570 63 570 140 588 140"/>
+    <path d="M550 113 C570 113 570 140 588 140"/>
+    <path d="M550 163 C570 163 570 140 588 140"/>
+    <path d="M550 213 C570 213 570 140 588 140"/>
+    <path d="M720 140 H748"/>
+    <path d="M815 172 V255 H460 V233" stroke-dasharray="6 4"/>
+  </g>
+</svg>
