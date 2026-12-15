@@ -45,6 +45,12 @@ python3 gemba.py patterns --team "Vendor A"
 
 A review can link people and teams, but only as fields. It judges the thing, never the person. A person or team needs three or more reviews before they count as a pattern. Every such pattern comes with a warning about confirmation bias, for good patterns as much as for bad ones: a team known for strong work can hide a weak delivery.
 
+## Background
+
+- **Muda, the seven wastes, and the five whys** come from the Toyota Production System: Taiichi Ohno, *Toyota Production System: Beyond Large-Scale Production* (1978, in English 1988). The seven wastes are overproduction, waiting, transport, overprocessing, inventory, motion and defects. The skill uses them as hints to name a waste, not as a checklist.
+- **Gemba and kaizen together** follow Masaaki Imai, *Gemba Kaizen: A Commonsense Approach to a Continuous Improvement Strategy* (1997, 2nd edition 2012). His earlier *Kaizen: The Key to Japan's Competitive Success* (1986) brought the term to the West.
+- **What is different here:** Lean was made for the factory floor. This skill asks the same questions of knowledge work and personal things, and adds joy against frustration, which is not part of Lean.
+
 ## Files
 
 - `SKILL.md`: the steps Claude follows and the note template.
