@@ -9,7 +9,6 @@ The skills assume a markdown knowledge base at `~/knowledge-base` (a folder of n
 | `handoff` | Ends a session with a self-contained handoff file in `~/knowledge-base/handoffs/`; a SessionStart hook loads the newest open one into the next session. |
 | `teach` | Stateful teaching over many sessions: mission, lessons as HTML, learning records, spaced retrieval. Customised from Matt Pocock's `teach` skill (see Credits). |
 | `teach-voice` | The phone and voice companion to `teach`, for claude.ai voice mode: reads the learning state through a qmd connector and leaves a session note for `teach` to fold in. |
-| `ai-wiki` | Maintains an LLM-written AI knowledge wiki (ingest, query, lint), after Andrej Karpathy's LLM wiki pattern. |
 | `architecture-council` | A council of 16 specialist advisors (solution architect, business analyst, NFR, security, delivery, standards, code quality and more) that review a design document, ADR, contract, repository or pull request in parallel and return structured verdicts, a synthesis and a decision record. Project knowledge lives in a context pack in the project, so the advisors stay generic. Needs Python 3 with PyYAML. |
 | `gemba` | Goes and looks at anything you run into, at work or in your own life, Lean style: does it deliver its intent, is the value (or the joy against the frustration) worth the time and money, is it done elsewhere, what is the root cause when it falls short (five whys), and what two or three small improvements are possible. One markdown note per review; `gemba.py` counts patterns across reviews, also per person and team, always with a warning about confirmation bias. Python 3, no packages. |
 | `gemini-delegate` | Hands well-scoped tasks to Gemini through the Antigravity CLI (`agy`): long-context summaries, unprimed second opinions, web research, each logged. |
@@ -43,7 +42,6 @@ In Toyota's gemba walk you go to where the work happens and look for yourself, f
 ## Credits
 
 - `teach` is adapted from the `teach` skill in [mattpocock/skills](https://github.com/mattpocock/skills), MIT License, Copyright (c) 2026 Matt Pocock.
-- `ai-wiki` follows Andrej Karpathy's LLM wiki pattern.
 - `architecture-council` follows Andrej Karpathy's LLM Council idea: independent advisors in parallel, then a chairman.
 
 ## Licence
