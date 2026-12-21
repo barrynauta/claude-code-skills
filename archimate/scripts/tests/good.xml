@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<model xmlns="http://www.opengroup.org/xsd/archimate/3.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="id-model">
+  <name xml:lang="en">Loan example</name>
+  <elements>
+    <element identifier="id-role" xsi:type="BusinessRole"><name xml:lang="en">Member</name></element>
+    <element identifier="id-ev" xsi:type="BusinessEvent"><name xml:lang="en">Item wanted</name></element>
+    <element identifier="id-p1" xsi:type="BusinessProcess"><name xml:lang="en">Request loan</name></element>
+    <element identifier="id-p2" xsi:type="BusinessProcess"><name xml:lang="en">Collect item</name></element>
+    <element identifier="id-j" xsi:type="OrJunction"/>
+    <element identifier="id-p3" xsi:type="BusinessProcess"><name xml:lang="en">Join waiting list</name></element>
+    <element identifier="id-obj" xsi:type="BusinessObject"><name xml:lang="en">Loan</name></element>
+    <element identifier="id-app" xsi:type="ApplicationComponent"><name xml:lang="en">Loan service</name></element>
+    <element identifier="id-out" xsi:type="Outcome"><name xml:lang="en">Item on loan</name></element>
+  </elements>
+  <relationships>
+    <relationship identifier="id-r1" source="id-role" target="id-p1" xsi:type="Assignment"/>
+    <relationship identifier="id-r2" source="id-role" target="id-p2" xsi:type="Assignment"/>
+    <relationship identifier="id-r3" source="id-ev" target="id-p1" xsi:type="Triggering"/>
+    <relationship identifier="id-r4" source="id-p1" target="id-j" xsi:type="Triggering"/>
+    <relationship identifier="id-r5" source="id-j" target="id-p2" xsi:type="Triggering"><name xml:lang="en">available</name></relationship>
+    <relationship identifier="id-r6" source="id-j" target="id-p3" xsi:type="Triggering"><name xml:lang="en">not available</name></relationship>
+    <relationship identifier="id-r7" source="id-p1" target="id-obj" xsi:type="Access" accessType="Write"/>
+    <relationship identifier="id-r8" source="id-app" target="id-p1" xsi:type="Serving"/>
+    <relationship identifier="id-r9" source="id-p2" target="id-out" xsi:type="Realization"/>
+    <relationship identifier="id-r10" source="id-role" target="id-p3" xsi:type="Assignment"/>
+  </relationships>
+  <views><diagrams>
+    <view identifier="id-v" xsi:type="Diagram"><name xml:lang="en">Borrow an item</name>
+      <node identifier="n-role" elementRef="id-role" xsi:type="Element" x="0" y="0" w="900" h="200">
+        <node identifier="n-p1" elementRef="id-p1" xsi:type="Element" x="150" y="40" w="120" h="55"/>
+        <node identifier="n-p2" elementRef="id-p2" xsi:type="Element" x="450" y="40" w="120" h="55"/>
+        <node identifier="n-p3" elementRef="id-p3" xsi:type="Element" x="450" y="120" w="120" h="55"/>
+        <node identifier="n-j" elementRef="id-j" xsi:type="Element" x="330" y="60" w="15" h="15"/>
+      </node>
+      <node identifier="n-ev" elementRef="id-ev" xsi:type="Element" x="0" y="240" w="120" h="55"/>
+      <node identifier="n-obj" elementRef="id-obj" xsi:type="Element" x="150" y="240" w="120" h="55"/>
+      <node identifier="n-app" elementRef="id-app" xsi:type="Element" x="150" y="320" w="120" h="55"/>
+      <node identifier="n-out" elementRef="id-out" xsi:type="Element" x="650" y="240" w="120" h="55"/>
+      <connection identifier="c3" relationshipRef="id-r3" xsi:type="Relationship" source="n-ev" target="n-p1"/>
+      <connection identifier="c4" relationshipRef="id-r4" xsi:type="Relationship" source="n-p1" target="n-j"/>
+      <connection identifier="c5" relationshipRef="id-r5" xsi:type="Relationship" source="n-j" target="n-p2"/>
+      <connection identifier="c6" relationshipRef="id-r6" xsi:type="Relationship" source="n-j" target="n-p3"/>
+      <connection identifier="c7" relationshipRef="id-r7" xsi:type="Relationship" source="n-p1" target="n-obj"/>
+      <connection identifier="c8" relationshipRef="id-r8" xsi:type="Relationship" source="n-app" target="n-p1"/>
+      <connection identifier="c9" relationshipRef="id-r9" xsi:type="Relationship" source="n-p2" target="n-out"/>
+    </view>
+  </diagrams></views>
+</model>
