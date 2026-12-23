@@ -1,5 +1,7 @@
 # claude-skills
 
+[![License](https://img.shields.io/github/license/barrynauta/claude-code-skills)](LICENSE) ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white) [![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?logo=claude&logoColor=white)](https://claude.com/claude-code)
+
 A few Claude Code skills I use every day, cleaned up for sharing. Each folder is one skill: copy it into `~/.claude/skills/` (or your agents skills folder) and adapt the paths.
 
 The skills assume a markdown knowledge base at `~/knowledge-base` (a folder of notes searched with [qmd](https://github.com/tobi/qmd)). Change the paths if yours lives elsewhere.
